@@ -1,0 +1,43 @@
+.conatiner {
+  width: 100%;
+  display: flex;
+  /* justify-content: center; */
+  padding-top: 170px;
+  flex-direction: column;
+  align-items: center;
+  height: 100vh;
+}
+.darkTheme {
+  color: #f6f6f6;
+  background-color: rgb(82, 73, 73);
+}
+.heading {
+  border-bottom: 1px solid lightgray;
+}
+.content {
+  padding-top: 44px;
+  display: flex;
+  flex-direction: column;
+}
+.title {
+  padding-bottom: 15px;
+  margin: auto;
+}
+.btn {
+  width: 150px;
+  height: 30px;
+  border-radius: 11px;
+  background-color: beige;
+}
+.btn:hover {
+  background-color: rgb(231, 192, 141);
+}
+.btn-counter {
+  width: 150px;
+  height: 30px;
+  border-radius: 11px;
+  background-color: lightskyblue;
+}
+.btn-counter:hover{
+    background-color: rgb(34, 153, 226);
+}
